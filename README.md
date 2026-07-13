@@ -1,16 +1,51 @@
-## Hi there 👋
+# Olá! Eu sou Jader Luis 👋
 
-<!--
-**jaderg72/jaderg72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+Sou Economista, Contador e estudante de Ciência de Dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiência em Controladoria, Finanças Corporativas, Business Intelligence e Análise de Dados, e atualmente desenvolvo projetos utilizando Python, SQL e Power BI para resolver problemas de negócio.
+
+Meu objetivo é atuar como Analista de Dados ou Cientista de Dados, transformando dados em informações que apoiem decisões estratégicas.
+
+---
+
+## Tecnologias
+
+- Python
+- SQL
+- Pandas
+- NumPy
+- Power BI
+- Git & GitHub
+- Excel
+- Machine Learning (em desenvolvimento)
+
+---
+
+## Atualmente estudando
+
+- Ciência de Dados
+- Estatística aplicada
+- Machine Learning
+- Engenharia de Dados
+- Inteligência Artificial
+
+---
+
+## Projetos
+
+Em breve você encontrará aqui projetos envolvendo:
+
+- Dashboard Econômico Brasileiro
+- Análise Financeira
+- Machine Learning
+- Power BI
+- SQL
+- Automação com Python
+
+---
+
+## Objetivo
+
+Construir soluções baseadas em dados para apoiar empresas na tomada de decisões.
